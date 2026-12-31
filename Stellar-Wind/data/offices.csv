@@ -1,0 +1,9 @@
+office,function,touched,touched_basis,touched_page,read_in,read_in_basis,read_in_page,coverage
+NSA,collection,2001-10-04,exact (first Authorization),28,2001-10-04,exact,23,NSA-controlled
+Attorney General,legal certification,2001-10-04,exact (certified same day),30,2001-10-04,exact,30,AG only
+OLC,legal analysis,2001-10-04,exact (certified with no OLC opinion),33,2001-11-02,no later than (Nov 2 memo),70 n.78,1 deputy; head never
+FBI Headquarters,lead handling,2001-10-15,approx (mid-Oct 2001 subfile),69,2001-09-30,approx (late Sept 2001),23 n.27,Director + staff
+FBI field offices,investigation,2001-10-15,approx (mid-Oct 2001 subfile),69,,never,64,tearline only (by design)
+OIPR,FISA practice,2001-12-15,approx (Dec 2001 - Jan 2002),74,2002-01-11,exact (NSA records),72 n.81,Counsel only
+FISA Court,judicial review,2002-01-01,approx (Dec 2001 - Jan 2002),74,2002-01-31,exact,77,1 of 11 judges
+Deputy AG's office,FISA approval,2002-01-11,exact (Kris memo),82,,never,82,never
