@@ -1,0 +1,6 @@
+id,case,cite,year,docket,role,path,format
+smith,Smith v. Maryland,442 U.S. 735,1979,78-5374,reference,Session9/Smith v. Maryland 442 US 735 (1979) LII.html,lii_classic
+jones,United States v. Jones,565 U.S. 400,2012,10-1259,comparison,Session9/United States v. Jones 565 US 400 (2012) LII.html,lii_modern
+riley,Riley v. California,573 U.S. 373,2014,13-132,comparison,Session9/Riley v. California 573 US 373 (2014) LII.html,lii_modern
+carpenter,Carpenter v. United States,585 U.S. 296,2018,16-402,comparison,Session9/Carpenter v. United States 585 US 296 (2018) LII.html,lii_modern
+chatrie,Chatrie v. United States,609 U.S. ___,2026,25-112,comparison,Session9/Chatrie v. United States No. 25-112 (2026) LII.html,lii_modern
