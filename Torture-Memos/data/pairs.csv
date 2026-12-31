@@ -1,0 +1,8 @@
+id,source,target,label,claim
+levin_replaces_bybee1,bybee1,levin,Bybee I → Levin,"Levin ""supersedes the August 2002 Memorandum in its entirety"" (Levin p. 2) yet says none of the prior opinions' conclusions would differ (n. 8)"
+techniques_redo_bybee2,bybee2,techniques2005,Bybee II → Bradbury Techniques,"The 2005 memo re-did the technique-by-technique analysis under the Levin standard and approved the same techniques"
+techniques_copy_levin,levin,techniques2005,Levin → Bradbury Techniques,"How much of the 2005 statutory analysis is Levin restated"
+status_targets_bybee1,bybee1,status2009,Bybee I → 2009 Status memo,"Which Bybee I passages the 2009 disavowal addresses"
+techniques_from_levin,techniques2005,levin,Bradbury Techniques → Levin,"Reverse direction: which sections of the 2005 memo trace to Levin"
+techniques_from_bybee2,techniques2005,bybee2,Bradbury Techniques → Bybee II,"Reverse direction: which sections of the 2005 memo trace to Bybee II"
+status_from_bybee1,status2009,bybee1,2009 Status memo → Bybee I,"Reverse direction: which Parts of Bybee I the disavowal's matching paragraphs land in"

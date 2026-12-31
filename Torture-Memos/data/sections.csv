@@ -1,0 +1,28 @@
+doc,order,section,label,short_label,start_page,end_page,start_phrase,verified
+bybee1,1,intro,Introduction and summary,Intro,2,3,,yes
+bybee1,2,part1_statute,"I. 18 U.S.C. §§ 2340-2340A (specific intent, severe pain, severe mental pain)",I. Statute,3,14,I.,yes
+bybee1,3,part2_cat,II. U.N. Convention Against Torture,II. CAT,15,23,Because Congress enacted,yes
+bybee1,4,part3_us_cases,III. U.S. judicial interpretation (TVPA),III. U.S. cases,23,28,III.,yes
+bybee1,5,part4_intl,IV. International decisions,IV. Int'l cases,28,32,IV.,yes
+bybee1,6,part5_cinc,V. The President's Commander-in-Chief power,V. C-in-C power,32,40,V.,yes
+bybee1,7,part6_defenses,VI. Defenses (necessity and self-defense),VI. Defenses,40,47,VI.,yes
+bybee1,8,conclusion,Conclusion,Conclusion,47,47,Conclusion,yes
+bybee1,9,appendix,Appendix: TVPA cases finding torture,Appendix,48,51,APPENDIX,yes
+levin,1,intro,Introduction and supersession (incl. footnote 8),Intro,2,3,,yes
+levin,2,statute_text,I. Text of the statute and the Convention,I. Text,4,6,Section 2340A provides,yes
+levin,3,severe,II(1) The meaning of severe,(1) Severe,6,11,(1) The meaning,yes
+levin,4,severe_physical,II(2) Severe physical pain or suffering,(2) Physical,11,13,(2) The meaning,yes
+levin,5,severe_mental,II(3) Severe mental pain or suffering,(3) Mental,13,16,(3) The meaning,yes
+levin,6,specific_intent,II(4) Specifically intended,(4) Intent,17,18,It is well recognized,yes
+bybee2,1,facts_techniques,I. Facts: the ten techniques,I. Techniques,2,5,,yes
+bybee2,2,facts_zubaydah,II. Context: SERE experience and the Zubaydah assessment,"II. SERE, Zubaydah",5,10,"In this part, we review",yes
+bybee2,3,analysis_physical,III. Analysis: severe physical pain,III. Physical pain,10,12,Section 2340A makes,yes
+bybee2,4,analysis_mental,III. Analysis: severe mental pain or suffering,III. Mental pain,12,17,We next consider whether,yes
+bybee2,5,analysis_intent,III. Analysis: specific intent and conclusion,"III. Intent, conclusion",17,19,Specific Intent.,yes
+techniques2005,1,intro,Introduction,Intro,1,3,,yes
+techniques2005,2,facts_background,I.A. Background on the program and its safeguards,I.A Program,4,6,,yes
+techniques2005,3,facts_techniques,I.B. The thirteen techniques,I.B Techniques,6,15,You have,yes
+techniques2005,4,facts_detainee,I.C. The detainee in question,I.C Detainee,15,16,. . You asked,yes
+techniques2005,5,standards,II. Legal standards (the Levin memorandum restated),II. Standards,16,28,Section 2340A provides,yes
+techniques2005,6,application,III. Application to each technique,III. Application,28,45,In the discussion that follows,yes
+techniques2005,7,conclusion,Conclusion,Conclusion,45,46,In sum,yes
