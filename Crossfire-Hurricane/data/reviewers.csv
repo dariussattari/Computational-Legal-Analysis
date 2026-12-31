@@ -1,0 +1,17 @@
+order,role,office,function,facts,page
+1,Case Agent 1,FBI Crossfire Hurricane team,drafted facts for OI,own_operations,vii
+2,SSA (affiant),FBI Crossfire Hurricane team,Woods verification and affidavit,own_operations,vii; xiii
+3,OGC Attorney,FBI OGC,legal review,case_team,vii
+4,OGC Unit Chief,FBI OGC,legal review,case_team,vi
+5,General Counsel,FBI OGC,concurrence,case_team,viii
+6,Deputy Director,FBI,concurrence,case_team,viii
+7,Director,FBI,certification,case_team,viii; x
+8,OI Attorney,NSD OI,drafted application,case_team,vii
+9,OI Unit Chief,NSD OI,supervisory review,case_team,vi
+10,OI Operations Section Chief and Deputy,NSD OI,supervisory review,case_team,vii
+11,Deputy Assistant Attorney General (OI oversight),NSD,review,case_team,vii; viii
+12,Acting Assistant Attorney General,NSD,review,case_team,vii
+13,Associate Deputy Attorney General (national security),ODAG,review,case_team,vii
+14,Principal Associate Deputy Attorney General,ODAG,review,case_team,vii
+15,Deputy Attorney General,ODAG,approval,case_team,vii; xiii
+16,FISC judge,FISC,probable cause finding,application_text,vi

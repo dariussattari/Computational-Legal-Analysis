@@ -1,0 +1,9 @@
+section,label,opinion,first,last,verified
+facts,Facts and procedural history (442 U.S. at 735-739),0,0,6,yes
+katz_framework,The Katz two-part test (442 U.S. at 739-741),0,7,11,yes
+pen_register_limits,What a pen register does and does not capture (442 U.S. at 741-742),0,12,14,yes
+third_party,No actual expectation in numbers conveyed to the phone company (442 U.S. at 742-743),0,15,18,yes
+assumption_of_risk,Miller: information voluntarily conveyed to a third party; assumption of risk (442 U.S. at 743-745),0,19,26,yes
+conclusion,Conclusion (442 U.S. at 745-746),0,27,27,yes
+stewart_dissent,Stewart dissent: dialed numbers have content and reveal intimate details (442 U.S. at 746-748),1,0,5,yes
+marshall_dissent,Marshall dissent: risk is not choice; the government would define the scope of privacy (442 U.S. at 748-752),2,0,11,yes

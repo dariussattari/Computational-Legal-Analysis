@@ -1,0 +1,8 @@
+# Derived artefacts. Everything here is regenerable with `make all`;
+# kept out of git so the repo stays reviewable rather than large.
+data/proc/
+__pycache__/
+*.pyc
+
+# Working drafts; the manuscript as submitted goes in paper/ once it is final.
+paper/*_draft.*

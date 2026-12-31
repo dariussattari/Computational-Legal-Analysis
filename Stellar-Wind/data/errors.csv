@@ -1,0 +1,9 @@
+id,error,type,reviewer,page,flagged_by,flagger_status,flag_date,flag_page
+D1,No discussion of Youngstown in the Sept 17 / Oct 4 / Nov 2 2001 memoranda,doctrinal,Yoo,37,Baker on first reading the Nov 2 memo,added_later,2002-01-11,73
+D2,FISA's wartime provision (50 U.S.C. 1811) not addressed,doctrinal,Yoo,36,OLC successors in the 2003-04 reassessment,later_reviewers,,36
+D3,Conclusory separation-of-powers analysis behind FISA-as-safe-harbor,doctrinal,Yoo,34,Goldsmith in the 2003-04 reassessment,later_reviewers,,34 n.41
+D4,Feb 2002 memo: FISA does not apply to Commander-in-Chief activity,doctrinal,Yoo,35 n.43,Bradbury (Jan 15 2009 memo),later_reviewers,2009-01-15,35 n.43
+F1,"Early memos analyzed a ""hypothetical"" randomized program that differed in key respects from NSA's actual operation",factual,Yoo,26-28,Gonzales conceded they did not fully address the program,unclear,,28
+F2,First Authorization's literal terms reached purely domestic content,factual,Ashcroft certification,29,Addington and Hayden; Mueller,original_group,2001-10-25,29; 59
+F3,"Yoo's May 2002 letter gave ""a broad overview"" without analyzing the program's specifics",factual,Yoo,83,Kollar-Kotelly,added_later,2002-05-17,83
+F4,"Baker told the Court program tips were ""salt in soup"" that could not be traced",factual,Baker,84,FBI tracing check added Mar 2004,operators,2004-03-01,84 n.98
