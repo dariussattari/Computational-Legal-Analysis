@@ -49,6 +49,9 @@ ones are recorded. It doubles as the source for a methods section.
 **`paper/`** — the manuscript in whatever format it was written, plus any figure not
 produced by code. Code-generated figures belong in `out/`.
 
+A short study, one whose whole method fits in a few paragraphs, can fold the check and
+the route into its README and skip `docs/`. The four studies after Trump-Youngstown do.
+
 ## Rules that make a study reproducible
 
 1. **`make all` rebuilds every number from raw text.** If a figure or statistic in the
