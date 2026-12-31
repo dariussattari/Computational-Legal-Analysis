@@ -13,7 +13,7 @@ from matplotlib.ticker import PercentFormatter
 from align import Alignment, retention_by_section
 from records import Paragraph, Section
 
-SURFACE = "#fcfcfb"
+SURFACE = "#ffffff"
 INK = "#0b0b0b"
 INK_2 = "#52514e"
 MUTED = "#898781"
@@ -124,8 +124,9 @@ def plot_retention(panels: list[tuple[Alignment, list[Paragraph], str, Alignment
 		ax.set_axisbelow(True)
 		ax.spines["left"].set_visible(False)
 		if overlay:
-			ax.legend(loc = "lower right", fontsize = 6, frameon = False, handlelength = 1.2)
-	fig.subplots_adjust(left = 0.13, right = 0.98, top = 0.9, bottom = 0.16)
+			# Below the axis label: inside the axes it covers the Appendix bar.
+			ax.legend(loc = "upper left", bbox_to_anchor = (-0.02, -0.2), ncol = 2, columnspacing = 1.2, borderaxespad = 0, fontsize = 6, frameon = False, handlelength = 1.2)
+	fig.subplots_adjust(left = 0.13, right = 0.98, top = 0.92, bottom = 0.21)
 	fig.savefig(path)
 	plt.close(fig)
 	return path
